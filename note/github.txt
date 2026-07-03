@@ -1,0 +1,21 @@
+one time each project to start git
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/hasantareksh-png/my-first-github-.git
+git push -u origin maingit commit -m "first commit"
+
+
+git commend and shortcut-
+
+git status - Displays modified, untracked, or staged files in your directory.
+git add -  <file>Moves specific file changes into the staging area.
+git add - Stages all modified and new files simultaneously.
+git commit -m "Your message"  - Saves your staged snapshot into local repository history.
+git log - Shows the chronological commit history of the current branch
+git branch - Lists all local branches in the repository.
+git remote add origin <url>  - Links your local repository to a remote server URL.
+git push -u origin <branch-name> - Uploads local commits to the remote branch and establishes tracking.
+git fetch - Downloads history updates from the remote without modifying local files.
+git pull - Fetches updates from the remote and instantly merges them into your active branch.
